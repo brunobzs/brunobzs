@@ -29,8 +29,8 @@ I'm a **Quality Assurance Engineer** focused on validating **web and mobile (iOS
 
 <p>
   <a href="https://github.com/brunobzs">
-    <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunobzs&layout=compact&langs_count=7&hide_border=true&theme=default"/>
-    <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=brunobzs&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default"/>
+    <img height="180" alt="Top languages" src="https://github-readme-stats.hackclub.dev/api/top-langs/?username=brunobzs&layout=compact&langs_count=7&hide_border=true&theme=default"/>
+    <img height="180" alt="GitHub stats" src="https://github-readme-stats.hackclub.dev/api?username=brunobzs&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default"/>
   </a>
 </p>
 
