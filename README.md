@@ -25,21 +25,6 @@ I'm a **Quality Assurance Engineer** focused on validating **web and mobile (iOS
   <img src="https://skillicons.dev/icons?i=js,ts,py,java,html,css,django,selenium,cypress,playwright,git,github,githubactions,linux,jira,confluence&perline=8" alt="Tech stack"/>
 </p>
 
-## 📊 GitHub Stats
-
-<p>
-  <a href="https://github.com/brunobzs">
-    <img height="180" alt="Top languages" src="https://github-readme-stats.hackclub.dev/api/top-langs/?username=brunobzs&layout=compact&langs_count=7&hide_border=true&theme=default"/>
-    <img height="180" alt="GitHub stats" src="https://github-readme-stats.hackclub.dev/api?username=brunobzs&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default"/>
-  </a>
-</p>
-
-## 🐍 Contribution snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/brunobzs/brunobzs/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
-</p>
-
 ## 📫 Let's connect
 
 I'm always open to talking about **quality engineering, test automation and software testing**. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/brunocarvalhoeng) or by [email](mailto:brunobzs@gmail.com).
